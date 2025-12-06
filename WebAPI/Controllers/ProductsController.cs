@@ -18,7 +18,6 @@ namespace WebAPI.Controllers
         }
 
         [HttpGet("getall")]
-        [SecuredOperation("admin")]
         public IActionResult GetAll()
         {
             var result = _productService.GetAll();
