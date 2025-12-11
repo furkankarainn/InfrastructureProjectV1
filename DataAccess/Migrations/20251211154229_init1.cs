@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace DataAccess.Migrations
 {
     /// <inheritdoc />
-    public partial class mig1 : Migration
+    public partial class init1 : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -109,8 +109,8 @@ namespace DataAccess.Migrations
                     Subdomain = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     LogoUrl = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     PlanTypeId = table.Column<int>(type: "int", nullable: false),
-                    MaxUser = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    MaxListing = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    MaxUser = table.Column<int>(type: "int", nullable: false),
+                    MaxListing = table.Column<int>(type: "int", nullable: false),
                     CreateDate = table.Column<DateTime>(type: "datetime2", nullable: false),
                     Status = table.Column<bool>(type: "bit", nullable: false)
                 },

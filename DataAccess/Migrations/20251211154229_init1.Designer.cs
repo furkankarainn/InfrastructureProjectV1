@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace DataAccess.Migrations
 {
     [DbContext(typeof(EmlakContext))]
-    [Migration("20251211120845_mig1")]
-    partial class mig1
+    [Migration("20251211154229_init1")]
+    partial class init1
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -272,13 +272,11 @@ namespace DataAccess.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("MaxListing")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                    b.Property<int>("MaxListing")
+                        .HasColumnType("int");
 
-                    b.Property<string>("MaxUser")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                    b.Property<int>("MaxUser")
+                        .HasColumnType("int");
 
                     b.Property<string>("Name")
                         .IsRequired()
