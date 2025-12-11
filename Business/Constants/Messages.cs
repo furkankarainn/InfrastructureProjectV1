@@ -8,24 +8,48 @@ namespace Business.Constants
 {
     public static class Messages
     {
-        public static string ProductAdded = "Ürün başarıyla eklendi";
-        public static string ProductDeleted = "Ürün başarıyla silindi";
-        public static string ProductUpdated = "Ürün başarıyla güncellendi";
+        #region General CRUD
+        public const string AddSuccessful = "Kayıt işlemi başarılı";
+        public const string DeleteSuccessful = "Silme işlemi başarılı";
+        public const string UpdateSuccessful = "Güncelleme işlemi başarılı";
+        public const string ListedSuccessful = "Kayıtlar listelendi";
+        #endregion
 
-        public static string UserNotFound = "Kullanıcı bulunamadı";
-        public static string PasswordError = "Şifre hatalı";
-        public static string SuccessfulLogin = "Sisteme giriş başarılı";
-        public static string UserAlreadyExists = "Bu kullanıcı zaten mevcut";
-        public static string UserRegistered = "Kullanıcı başarıyla kaydedildi";
-        public static string AccessTokenCreated = "Access token başarıyla oluşturuldu";
+        #region Auth / User
+        public const string UserNotFound = "Kullanıcı bulunamadı";
+        public const string PasswordError = "Şifre hatalı";
+        public const string SuccessfulLogin = "Sisteme giriş başarılı";
+        public const string UserAlreadyExists = "Bu kullanıcı zaten mevcut";
+        public const string UserRegistered = "Kullanıcı başarıyla kaydedildi";
+        public const string AccessTokenCreated = "Access token başarıyla oluşturuldu";
+        public const string AuthorizationDenied = "Yetkiniz yok";
+        #endregion
 
-        public static string AuthorizationDenied = "Yetkiniz yok";
-        public static string ProductNameAlreadyExists = "Ürün ismi zaten mevcut";
+        #region System
+        public const string MaintenanceTime = "Sistem bakımda";
+        #endregion
 
-        public static string ProductNameInvalid = "Ürün ismi geçersiz";
-        public static string MaintenanceTime = "Sistem bakımda";
-        public static string ProductsListed = "Ürünler listelendi";
-        public static string ProductCountOfCategoryError = "Bir kategoride en fazla 10 ürün olabilir";
-        public static string CategoryLimitExceded = "Kategori limiti aşıldığı için yeni ürün eklenemiyor";
+        #region Validation
+        public static class Tenant
+        {
+            public const string NameRequired = "Tenant adı boş olamaz.";
+            public const string NameMaxLength = "Tenant adı en fazla 100 karakter olabilir.";
+
+            public const string SubdomainRequired = "Subdomain boş olamaz.";
+            public const string SubdomainMaxLength = "Subdomain en fazla 50 karakter olabilir.";
+            public const string SubdomainInvalid = "Subdomain sadece küçük harf, rakam ve tire içerebilir.";
+
+            public const string LogoUrlMaxLength = "Logo URL en fazla 250 karakter olabilir.";
+            public const string LogoUrlInvalid = "Logo URL geçerli bir adres olmalıdır.";
+
+            public const string MaxUserMinValue = "Maksimum kullanıcı sayısı 0 veya daha büyük bir sayı olmalıdır.";
+
+            public const string MaxListingMinValue = "Maksimum ilan sayısı 0 veya daha büyük bir sayı olmalıdır.";
+
+            public const string PlanTypeRequired = "Plan bilgisi seçilmelidir.";
+        }
+
+        #endregion
+
     }
 }

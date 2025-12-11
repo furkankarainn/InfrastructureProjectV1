@@ -19,11 +19,20 @@ namespace Business.DependencyResolvers.Autofac
     {
         protected override void Load(ContainerBuilder builder)
         {
-            builder.RegisterType<ProductManager>().As<IProductService>().SingleInstance();
-            builder.RegisterType<EfProductDal>().As<IProductDal>().SingleInstance();
+            builder.RegisterType<DefLookupManager>().As<IDefLookupService>();
+            builder.RegisterType<EfDefLookupDal>().As<IDefLookupDal>();
 
-            builder.RegisterType<CategoryManager>().As<ICategoryService>().SingleInstance();
-            builder.RegisterType<EfCategoryDal>().As<ICategoryDal>().SingleInstance();
+            builder.RegisterType<ListingManager>().As<IListingService>();
+            builder.RegisterType<EfListingDal>().As<IListingDal>();
+
+            builder.RegisterType<MessageManager>().As<IMessageService>();
+            builder.RegisterType<EfMessageDal>().As<IMessageDal>();
+
+            builder.RegisterType<NotificationManager>().As<INotificationService>();
+            builder.RegisterType<EfNotificationDal>().As<INotificationDal>();
+
+            builder.RegisterType<TenantManager>().As<ITenantService>();
+            builder.RegisterType<EfTenantDal>().As<ITenantDal>();
 
             builder.RegisterType<UserManager>().As<IUserService>();
             builder.RegisterType<EfUserDal>().As<IUserDal>();

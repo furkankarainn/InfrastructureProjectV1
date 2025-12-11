@@ -34,6 +34,9 @@ namespace Business.Concrete
                 LastName = userForRegisterDto.LastName,
                 PasswordHash = passwordHash,
                 PasswordSalt = passwordSalt,
+                AvatarUrl = userForRegisterDto.AvatarUrl,
+                Phone = userForRegisterDto.Phone,
+                TenantId = userForRegisterDto.TenantId,
                 Status = true
             };
             _userService.Add(user);
