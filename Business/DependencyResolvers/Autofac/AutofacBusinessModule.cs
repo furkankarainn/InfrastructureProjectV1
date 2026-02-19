@@ -22,18 +22,6 @@ namespace Business.DependencyResolvers.Autofac
             builder.RegisterType<DefLookupManager>().As<IDefLookupService>();
             builder.RegisterType<EfDefLookupDal>().As<IDefLookupDal>();
 
-            builder.RegisterType<ListingManager>().As<IListingService>();
-            builder.RegisterType<EfListingDal>().As<IListingDal>();
-
-            builder.RegisterType<MessageManager>().As<IMessageService>();
-            builder.RegisterType<EfMessageDal>().As<IMessageDal>();
-
-            builder.RegisterType<NotificationManager>().As<INotificationService>();
-            builder.RegisterType<EfNotificationDal>().As<INotificationDal>();
-
-            builder.RegisterType<TenantManager>().As<ITenantService>();
-            builder.RegisterType<EfTenantDal>().As<ITenantDal>();
-
             builder.RegisterType<UserManager>().As<IUserService>();
             builder.RegisterType<EfUserDal>().As<IUserDal>();
 

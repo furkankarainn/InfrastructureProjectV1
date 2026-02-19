@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace DataAccess.Concrete.EntityFramework
 {
-    public class EfDefLookupDal : EfEntityRepositoryBase<DefLookup, EmlakContext>, IDefLookupDal
+    public class EfDefLookupDal : EfEntityRepositoryBase<DefLookup, BackendContext>, IDefLookupDal
     {
 
     }
